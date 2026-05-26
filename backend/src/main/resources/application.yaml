@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: takehome
+app:
+  edf-path: /tmp/test-edf
